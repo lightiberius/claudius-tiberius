@@ -6,6 +6,11 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.2 · 2026-12
+
+- **Sharper start-up picture,** the right shape on every screen (no more stretch on tablets and the Steam Deck).
+- **The hidden extras got bigger.** 🌈
+
 ## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.1 · 2026-12
 
 - **SUPPORT and REPORT** now write to lightiberius@gmail.com. Install right over 1.0.0; your shows and settings stay.
