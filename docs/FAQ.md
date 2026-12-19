@@ -76,7 +76,7 @@ The quickest way is from inside the app. It fills in the details for you (app ve
 - **PuntBrush:** **SETTINGS → TESTING → REPORT**. Choose ISSUE or FEATURE, write a short note, and send it with **EMAIL** (mail app, Gmail or Outlook), or **COPY** it into any message. **SUPPORT** writes us a plain email.
 - **VU:** **SETUP → RIG CHECK → HEALTH → BUG REPORT** (or **SUPPORT BUNDLE (ZIP)** for everything), then attach it to an email.
 
-**The support address is `lightiberius@gmail.com`.** (PuntBrush 1.0.0's SUPPORT and REPORT keys use an older address of mine that reaches me too; the next version switches to this one. You can change the address on the SUPPORT key: hold it.)
+**The support address is `lightiberius@gmail.com`.** It's also the address the apps' SUPPORT and REPORT keys use out of the box (PuntBrush from 1.0.1).
 
 Please say which app and version (PuntBrush: SETTINGS → APP; VU: bottom of the left rail), which machine, and what you were doing.
 

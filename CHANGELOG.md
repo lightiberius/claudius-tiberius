@@ -6,6 +6,10 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.1 · 2026-12
+
+- **SUPPORT and REPORT** now write to lightiberius@gmail.com. Install right over 1.0.0; your shows and settings stay.
+
 ## <img src="assets/icon-vu.png" alt="" width="28"> VIDEO UTILITIBERIUS 2.0.0 · 2026-12
 
 **The big redesign.** VU's first public release.
