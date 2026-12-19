@@ -1,0 +1,41 @@
+<img src="assets/hdr-changelog.png" alt="WHAT'S NEW" width="100%">
+
+[← BACK TO THE FRONT PAGE](README.md)
+
+Newest at the top. Short and friendly: the full detail is in each app's built-in help.
+
+---
+
+## <img src="assets/icon-vu.png" alt="" width="28"> VIDEO UTILITIBERIUS 2.0.0 · 2026-12
+
+**The big redesign.** VU's first public release.
+
+- **SHOW and SETUP.** One key flips between the gig and everything before it.
+- **SHOW page:** LTC timecode with the setlist, outputs health, DOORS and DOWNBEAT countdowns, and PANIC always in reach (BLACKOUT, SAFE MAIN, ALL LIVE, and the three LOCK screens).
+- **New look**, in the same family as PuntBrush: deep black-green, a colour for every section, CRT glow. Tibs's own logo, mascot and start-up splash.
+- **Command palette:** press **Ctrl+Space** (or Ctrl+K) and type what you want. The status chips at the top are clickable too.
+- **Faster and smoother:** drawing moved into compiled code; slow scans and picture loading run in the background.
+- **Network fixed up:** adapters read correctly, Art-Net and sACN received on their own thread, sACN on every adapter, PING ×4.
+- **FRIENDS:** a badge lights up when PuntBrush is on the network.
+- **ABOUT · LICENCE:** the MIT License, third-party notices and a privacy note, inside the app.
+- **Checked before going public:** a security pass, every finding fixed.
+- …and a couple of secrets for the crew to find. 🌈
+
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.0 · 2026-12
+
+**First public release.** Windows, Steam Deck / Linux and Android.
+
+- **Draw with light:** brushes and scenes with joined, gap-free lines that fade smoothly; up to 64 fingers and mirror copies.
+- **Bold scenes for pixel mapping:** BLOCKS, BEAT RINGS, FOG BANKS, CURTAIN, BONFIRE, PINS (a light-brite box of rainbow pins) and many more.
+- **Out to the rig:** NDI® with your choice of size and frame rate; PIXEL OUT over Art-Net (broadcast or unicast) or sACN with fixture layouts (RGBW, 16-bit, gamma, dimmer).
+- **From the desk:** DESK IN takes colours and tempo from your console, with a live DESK MAP and a DMX monitor. Network input measured and tuned: about 13 ms from packet to screen.
+- **Tempo everywhere:** TAP, the music (USE BPM), the desk (DESK TEMPO) or MIDI clock; LFOs on the dashboard faders.
+- **MIDI** with LEARN, controller PROFILES and FEEDBACK (Windows); **OSC** everywhere.
+- **Make it yours:** ARRANGE drags tabs, modules and keys into your order; LOOKS pages; HIDE for a clean screen.
+- **Shows you can trust:** every save whole or not at all, autosave, backups, RESTORE. First start offers CLEAN START or STARTER.
+- **HELP built in** (SETTINGS → HELP), plus REPORT and SUPPORT to tell us about a problem from inside the app.
+- **Start-up splash** with Tibs's rainbow ARC and a live status line.
+- **Checked before going public:** a full security pass (OSC and MIDI hardened, file size caps, no personal data in the builds).
+- …and a hidden SHOW MODE and a secret scene for those who look. 🌈
+
+<sub>NDI® is a registered trademark of Vizrt NDI AB · <a href="https://ndi.video">ndi.video</a></sub>
