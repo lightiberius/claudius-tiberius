@@ -36,11 +36,11 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
 <tr><td><img src="assets/step-3.png" alt="3" width="48"></td><td><b>STUCK?</b> Each platform has a picture-by-picture guide: <a href="docs/INSTALL-WINDOWS.md">Windows</a> · <a href="docs/INSTALL-STEAM-DECK-LINUX.md">Steam Deck &amp; Linux</a> · <a href="docs/INSTALL-ANDROID.md">Android</a>.</td></tr>
 </table>
 
-<p align="center"><b>PUNTBRUSH 1.0.2</b></p>
+<p align="center"><b>PUNTBRUSH 1.0.5</b></p>
 <p align="center">
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.2/PuntBrush-Setup.exe"><img src="assets/btn-puntbrush-windows.png" alt="Download PuntBrush for Windows (PuntBrush-Setup.exe, about 32 MB)" width="560"></a><br>
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.2/PuntBrush-linux-x86_64.tar.gz"><img src="assets/btn-puntbrush-steamdeck-linux.png" alt="Download PuntBrush for Steam Deck and Linux (PuntBrush-linux-x86_64.tar.gz, about 40 MB)" width="560"></a><br>
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.2/PuntBrush.apk"><img src="assets/btn-puntbrush-android.png" alt="Download PuntBrush for Android (PuntBrush.apk, about 35 MB)" width="560"></a>
+  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush-Setup.exe"><img src="assets/btn-puntbrush-windows.png" alt="Download PuntBrush for Windows (PuntBrush-Setup.exe, about 33 MB)" width="560"></a><br>
+  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush-linux-x86_64.tar.gz"><img src="assets/btn-puntbrush-steamdeck-linux.png" alt="Download PuntBrush for Steam Deck and Linux (PuntBrush-linux-x86_64.tar.gz, about 42 MB)" width="560"></a><br>
+  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush.apk"><img src="assets/btn-puntbrush-android.png" alt="Download PuntBrush for Android (PuntBrush.apk, about 37 MB)" width="560"></a>
 </p>
 
 <p align="center"><b>VIDEO UTILITIBERIUS 2.0.0</b></p>
@@ -62,7 +62,7 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
 <p align="center"><img src="assets/divider.png" alt="" width="100%"></p>
 
 <a id="puntbrush"></a>
-<img src="assets/hdr-puntbrush.png" alt="PUNTBRUSH 1.0.2" width="100%">
+<img src="assets/hdr-puntbrush.png" alt="PUNTBRUSH 1.0.5" width="100%">
 
 <p align="center"><img src="assets/hero-puntbrush.png" alt="PuntBrush: draw with light. NDI, Art-Net, sACN, pixel mapping." width="100%"></p>
 
@@ -87,6 +87,7 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
 - **SCENES** that move by themselves: particles, weather, liquids, fire, PINS. Big bold scenes read best on a rig.
 - **LOOKS**, **FAVORITES** and **HITS** to fire whole states with one press. **CLEAR** held resets everything.
 - **LOOPS**: record what you draw in time on up to five layers. Tempo from TAP, the music (USE BPM), the desk or MIDI clock.
+- **MOTIONS**: record how your fingers move, on five layers beside the loops, and play it back with any brush.
 - **OUTPUT**: NDI out with your choice of size and frame rate. **PIXEL OUT** sends Art-Net or sACN to fixtures by universe and address (RGB, RGBW, 16-bit, gamma).
 - **DESK IN**: let your lighting console set PuntBrush's colours and tempo over Art-Net or sACN.
 - **MIDI** (Windows) with LEARN and controller PROFILES; **OSC** in everywhere.

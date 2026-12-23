@@ -7,7 +7,7 @@ For **PuntBrush** on an Android tablet. PuntBrush isn't in the Play Store, so yo
 ## STEP BY STEP
 
 <table>
-<tr><td width="56"><img src="../assets/step-1.png" alt="1" width="48"></td><td><b>ON THE TABLET, DOWNLOAD</b> <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.2/PuntBrush.apk"><code>PuntBrush.apk</code></a> in Chrome (or your browser). If it warns that the file could be harmful, tap <b>Download anyway</b>.</td></tr>
+<tr><td width="56"><img src="../assets/step-1.png" alt="1" width="48"></td><td><b>ON THE TABLET, DOWNLOAD</b> <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush.apk"><code>PuntBrush.apk</code></a> in Chrome (or your browser). If it warns that the file could be harmful, tap <b>Download anyway</b>.</td></tr>
 <tr><td><img src="../assets/step-2.png" alt="2" width="48"></td><td><b>TAP THE FILE</b> when the download finishes (or open <b>Files → Downloads</b> and tap <code>PuntBrush.apk</code>).</td></tr>
 <tr><td><img src="../assets/step-3.png" alt="3" width="48"></td><td><b>ALLOW THE SOURCE.</b> The first time, Android says it isn't allowed to install unknown apps from this source. Tap <b>Settings</b>, switch on <b>Allow from this source</b>, then press <b>Back</b>.</td></tr>
 <tr><td><img src="../assets/step-4.png" alt="4" width="48"></td><td><b>TAP INSTALL</b>, then <b>Open</b>. PuntBrush is now in your apps.</td></tr>

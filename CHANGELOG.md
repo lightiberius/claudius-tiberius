@@ -6,6 +6,16 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.5 · 2026-12
+
+- **MOTIONS:** record how your fingers move, on five layers beside the loops, and play it back with any brush.
+- **Libraries** for loops and motions, 30 keys each, with LOOP or ONCE.
+- **Colors that mean something:** red is only for danger. Brush is lime, loops cyan, motions violet, recording pink.
+- **NDI AUTO** sends from one network address, the best one it finds. ALL ADAPTERS brings back the old way.
+- **A new STARTER show,** MOVE for every kind of preset, and your own FX presets on the main FX keys.
+- **Smoother** with many loops playing; autosave works in the background.
+- **Steam Deck and Linux** install with a double-click. New app icon. 🌈
+
 ## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.2 · 2026-12
 
 - **Sharper start-up picture,** the right shape on every screen (no more stretch on tablets and the Steam Deck).
