@@ -172,7 +172,7 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
 | Guide | For |
 |---|---|
 | 🪟 [**INSTALL ON WINDOWS**](docs/INSTALL-WINDOWS.md) | PuntBrush and VU: SmartScreen, the installer, the firewall question |
-| 🎮 [**STEAM DECK & LINUX**](docs/INSTALL-STEAM-DECK-LINUX.md) | PuntBrush: Desktop Mode, install.sh, Add to Steam |
+| 🎮 [**STEAM DECK & LINUX**](docs/INSTALL-STEAM-DECK-LINUX.md) | PuntBrush: Desktop Mode, double-click to install, Add to Steam |
 | 📱 [**INSTALL ON ANDROID**](docs/INSTALL-ANDROID.md) | PuntBrush: installing an APK on a tablet |
 | ✅ [**CHECK YOUR DOWNLOAD**](docs/VERIFY-DOWNLOADS.md) | Optional: make sure the file arrived whole |
 | ❓ [**QUESTIONS & ANSWERS**](docs/FAQ.md) | Where are my shows? MIDI? NDI? How do I report a problem? |
