@@ -6,8 +6,8 @@
 
 Every release page lists a **fingerprint** (a SHA-256 checksum, 64 letters and numbers) for each file, and also has a `SHA256SUMS.txt` file. You make the fingerprint of your download and see if they match.
 
-- PuntBrush 1.0.5: [release page](https://github.com/lightiberius/claudius-tiberius/releases/tag/puntbrush-v1.0.5)
-- Video Utilitiberius 2.0.0: [release page](https://github.com/lightiberius/claudius-tiberius/releases/tag/vu-v2.0.0)
+- PuntBrush 1.0.5: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/puntbrush-v1.0.5)
+- Video Utilitiberius 2.0.0: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/vu-v2.0.0)
 
 ## ON WINDOWS (POWERSHELL)
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-claudius-tiberius.png" alt="PuntBrush and Video Utilitiberius: free apps for lighting and video crews, by Claudius Tiberius" width="100%">
+  <img src="assets/hero-claudius-tiberius.png" alt="PuntBrush and Video Utilitiberius: free apps for lighting and video crews, by Tiberius Claudius" width="100%">
 </p>
 
 <h3 align="center">TWO FREE APPS FOR THE PEOPLE WHO RUN THE SHOW.<br>DRAW LIGHT WITH YOUR FINGERS. KEEP YOUR VIDEO RIG HONEST.</h3>
@@ -38,18 +38,18 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
 
 <p align="center"><b>PUNTBRUSH 1.0.5</b></p>
 <p align="center">
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush-Setup.exe"><img src="assets/btn-puntbrush-windows.png" alt="Download PuntBrush for Windows (PuntBrush-Setup.exe, about 33 MB)" width="560"></a><br>
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush-linux-x86_64.tar.gz"><img src="assets/btn-puntbrush-steamdeck-linux.png" alt="Download PuntBrush for Steam Deck and Linux (PuntBrush-linux-x86_64.tar.gz, about 42 MB)" width="560"></a><br>
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/puntbrush-v1.0.5/PuntBrush.apk"><img src="assets/btn-puntbrush-android.png" alt="Download PuntBrush for Android (PuntBrush.apk, about 37 MB)" width="560"></a>
+  <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/puntbrush-v1.0.5/PuntBrush-Setup.exe"><img src="assets/btn-puntbrush-windows.png" alt="Download PuntBrush for Windows (PuntBrush-Setup.exe, about 33 MB)" width="560"></a><br>
+  <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/puntbrush-v1.0.5/PuntBrush-linux-x86_64.tar.gz"><img src="assets/btn-puntbrush-steamdeck-linux.png" alt="Download PuntBrush for Steam Deck and Linux (PuntBrush-linux-x86_64.tar.gz, about 42 MB)" width="560"></a><br>
+  <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/puntbrush-v1.0.5/PuntBrush.apk"><img src="assets/btn-puntbrush-android.png" alt="Download PuntBrush for Android (PuntBrush.apk, about 37 MB)" width="560"></a>
 </p>
 
 <p align="center"><b>VIDEO UTILITIBERIUS 2.0.0</b></p>
 <p align="center">
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases/download/vu-v2.0.0/VideoUtilitiberius-Setup.exe"><img src="assets/btn-vu-windows.png" alt="Download Video Utilitiberius for Windows (VideoUtilitiberius-Setup.exe)" width="560"></a>
+  <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/vu-v2.0.0/VideoUtilitiberius-Setup.exe"><img src="assets/btn-vu-windows.png" alt="Download Video Utilitiberius for Windows (VideoUtilitiberius-Setup.exe)" width="560"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/lightiberius/claudius-tiberius/releases"><img src="assets/btn-all-releases.png" alt="Every file and older versions" width="400"></a>
+  <a href="https://github.com/lightiberius/tiberius-claudius/releases"><img src="assets/btn-all-releases.png" alt="Every file and older versions" width="400"></a>
 </p>
 
 > [!TIP]
@@ -192,6 +192,6 @@ Both apps are free and open under the **[MIT License](LICENSE)**, Copyright (c) 
 This repository holds the downloads and guides only.
 
 <p align="center">
-  <b>Made by Claudius Tiberius — designed and directed by Tiberius and coded by Claude.</b><br><br>
-  <img src="assets/signature.png" alt="BY CLAUDIUS TIBERIUS" height="32">
+  <b>Made by Tiberius Claudius — designed and directed by Tiberius and coded by Claude.</b><br><br>
+  <img src="assets/signature.png" alt="BY TIBERIUS CLAUDIUS" height="32">
 </p>

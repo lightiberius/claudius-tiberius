@@ -86,6 +86,6 @@ Please say which app and version (PuntBrush: SETTINGS → APP; VU: bottom of the
 
 ### WHO MADE THIS?
 
-**Made by Claudius Tiberius — designed and directed by Tiberius and coded by Claude.**
+**Made by Tiberius Claudius — designed and directed by Tiberius and coded by Claude.**
 
 <sub>NDI® is a registered trademark of Vizrt NDI AB · <a href="https://ndi.video">ndi.video</a></sub>
