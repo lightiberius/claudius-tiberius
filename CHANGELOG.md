@@ -6,6 +6,19 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.6 · 2026-12
+
+- **The credit now reads Tiberius Claudius:** in ABOUT, the license, the start-up splash and the sign-off.
+- **NDI video on grandMA3 consoles:** every frame now carries its own timecode, so a grandMA3 that listed PuntBrush but showed no picture can show it.
+- **Android: uninstall 1.0.5 first.** 1.0.6 is signed with a new key, so it does not install over an older PuntBrush on a tablet. Windows and Steam Deck / Linux install right over it as before.
+
+## <img src="assets/icon-vu.png" alt="" width="28"> VIDEO UTILITIBERIUS 2.0.2 · 2026-12
+
+- **Red means danger.** VIDEO is blue now; keys that change what the screens show are amber; every key that can hurt the show (BLACKOUT, CLEAR, STOP, REMOVE) has one red look, solid when live or armed.
+- **The footer BLACKOUT key lights** while a blackout is on.
+- **Warnings that destroy nothing are amber;** failures stay red.
+- **The credit now reads Tiberius Claudius.** Installs right over 2.0.0 and keeps your settings.
+
 ## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.5 · 2026-12
 
 - **MOTIONS:** record how your fingers move, on five layers beside the loops, and play it back with any brush.

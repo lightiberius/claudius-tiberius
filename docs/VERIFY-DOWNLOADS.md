@@ -6,8 +6,8 @@
 
 Every release page lists a **fingerprint** (a SHA-256 checksum, 64 letters and numbers) for each file, and also has a `SHA256SUMS.txt` file. You make the fingerprint of your download and see if they match.
 
-- PuntBrush 1.0.5: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/puntbrush-v1.0.5)
-- Video Utilitiberius 2.0.0: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/vu-v2.0.0)
+- PuntBrush 1.0.6: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/puntbrush-v1.0.6)
+- Video Utilitiberius 2.0.2: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/vu-v2.0.2)
 
 ## ON WINDOWS (POWERSHELL)
 
@@ -61,19 +61,19 @@ The easiest way is to check the APK on a computer (above) before copying it to t
 
 ## THE FINGERPRINTS FOR THESE VERSIONS
 
-**PuntBrush 1.0.5**
+**PuntBrush 1.0.6**
 
 ```
-facdd41969719245296ac62f6d012719838256d5e36ebab2eaa6fbc69c0d9b72  PuntBrush-Setup.exe
-a303de1a64a2d83e62216ac00485cee435e2b44e9069039e8cb5ecaf1da0d3f5  PuntBrush-linux-x86_64.tar.gz
-11cf9aa187bd5dd0e651f06dda26537481ead32dfe57452792998367b21cc86b  PuntBrush.apk
+b7ab59bd8ead854d5efff9080a1f3c789f4bce5ab85bf211c6f10b0b1e81d3d8  PuntBrush-Setup.exe
+472a7fb77864f18382a10862ccb1772b66405b2e4602007ff12015cd69ce77ca  PuntBrush-linux-x86_64.tar.gz
+48d975fa59e5582af42c9bea0e9d824afba8c5ac8dd1b5da94e3b1c8d6f6ae39  PuntBrush.apk
 ```
 
-**Video Utilitiberius 2.0.0**
+**Video Utilitiberius 2.0.2**
 
 ```
-30d751653598ad386bc773fce7a056cb4f1a74f5c119430c3454ca917892f757  VideoUtilitiberius-Setup.exe
+e45d3afea11190c4b4be89147f0d34f10d18614978133be77472356b06863a19  VideoUtilitiberius-Setup.exe
 ```
 
 > [!NOTE]
-> The example above is PuntBrush 1.0.0's Windows installer (1.0.5's fingerprints are listed above). Every version has its own fingerprints: always compare with the release page for the version you downloaded.
+> The example above is PuntBrush 1.0.0's Windows installer (1.0.6's fingerprints are listed above). Every version has its own fingerprints: always compare with the release page for the version you downloaded.
