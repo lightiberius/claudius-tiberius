@@ -7,7 +7,7 @@
 Every release page lists a **fingerprint** (a SHA-256 checksum, 64 letters and numbers) for each file, and also has a `SHA256SUMS.txt` file. You make the fingerprint of your download and see if they match.
 
 - PuntBrush 1.0.7: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/puntbrush-v1.0.7)
-- Video Utilitiberius 2.0.3: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/vu-v2.0.3)
+- Video Utilitiberius 2.0.4: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/vu-v2.0.4)
 
 ## ON WINDOWS (POWERSHELL)
 
@@ -69,10 +69,10 @@ ac3b99a2467247cc89591d37c9e1c60b31739cd1f6593794c1937a39392c9c30  PuntBrush-linu
 b3162a97e99835960fedfb5555686961365f988f03dedea890421744183038f9  PuntBrush.apk
 ```
 
-**Video Utilitiberius 2.0.3**
+**Video Utilitiberius 2.0.4**
 
 ```
-b8304b5fe4c72c500c90b977e959c5e332f57941ab8900aeecbc2652b734a761  VideoUtilitiberius-Setup.exe
+0c52e06a00d9e5c326ddcd935855af5eef4e398caa0657cddde95127893b0d07  VideoUtilitiberius-Setup.exe
 ```
 
 > [!NOTE]

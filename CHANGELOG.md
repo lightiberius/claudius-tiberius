@@ -6,6 +6,12 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-vu.png" alt="" width="28"> VIDEO UTILITIBERIUS 2.0.4 · 2026-12
+
+- **Fixed:** saving the settings no longer shows HOTKEYS FAIL for the three LOCK keys.
+- **PANIC and LOCK keys** start as **Ctrl+Alt+Shift** + B, M, N, L, I, K on a new install (they were Ctrl+Alt). If you already have VU, your own keys stay; change them in SETTINGS.
+- **The last pictures in the new colours:** the computer's frame, the badge on test cards, and the Friends icon. Installs right over 2.0.3.
+
 ## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.7 · 2026-12
 
 - **New colours, "Crystal":** pure yellow in the middle out to magenta, in the name, the start-up splash and its border.

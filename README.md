@@ -43,9 +43,9 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
   <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/puntbrush-v1.0.7/PuntBrush.apk"><img src="assets/btn-puntbrush-android.png" alt="Download PuntBrush for Android (PuntBrush.apk, about 37 MB)" width="560"></a>
 </p>
 
-<p align="center"><b>VIDEO UTILITIBERIUS 2.0.3</b></p>
+<p align="center"><b>VIDEO UTILITIBERIUS 2.0.4</b></p>
 <p align="center">
-  <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/vu-v2.0.3/VideoUtilitiberius-Setup.exe"><img src="assets/btn-vu-windows.png" alt="Download Video Utilitiberius for Windows (VideoUtilitiberius-Setup.exe)" width="560"></a>
+  <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/vu-v2.0.4/VideoUtilitiberius-Setup.exe"><img src="assets/btn-vu-windows.png" alt="Download Video Utilitiberius for Windows (VideoUtilitiberius-Setup.exe)" width="560"></a>
 </p>
 
 <p align="center">
@@ -111,7 +111,7 @@ Both are free (MIT licence). You **don't need a GitHub account** and you don't n
 <p align="center"><img src="assets/divider.png" alt="" width="100%"></p>
 
 <a id="video-utilitiberius"></a>
-<img src="assets/hdr-vu.png" alt="VIDEO UTILITIBERIUS 2.0.3" width="100%">
+<img src="assets/hdr-vu.png" alt="VIDEO UTILITIBERIUS 2.0.4" width="100%">
 
 <p align="center"><img src="assets/hero-video-utilitiberius.png" alt="Video Utilitiberius" width="100%"></p>
 
