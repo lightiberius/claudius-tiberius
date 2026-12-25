@@ -6,6 +6,17 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.7 · 2026-12
+
+- **New colours, "Crystal":** pure yellow in the middle out to magenta, in the name, the start-up splash and its border.
+- **The icon's rainbow arc in new colours,** magenta outside to violet inside, in a magenta-and-yellow frame.
+- Android: if you already have 1.0.6, install right over it. From 1.0.5 or older, uninstall first (see 1.0.6).
+
+## <img src="assets/icon-vu.png" alt="" width="28"> VIDEO UTILITIBERIUS 2.0.3 · 2026-12
+
+- **New colours, "Phosphor":** the name runs from blue to bright lime, in the banner, the header and the start-up splash and its border.
+- **The icon's frame** is blue and lime; the little computer is unchanged. Installs right over 2.0.2 and keeps your settings.
+
 ## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.6 · 2026-12
 
 - **The credit now reads Tiberius Claudius:** in ABOUT, the license, the start-up splash and the sign-off.
