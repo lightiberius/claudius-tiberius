@@ -6,7 +6,7 @@
 
 Every release page lists a **fingerprint** (a SHA-256 checksum, 64 letters and numbers) for each file, and also has a `SHA256SUMS.txt` file. You make the fingerprint of your download and see if they match.
 
-- PuntBrush 1.0.7: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/puntbrush-v1.0.7)
+- PuntBrush 1.0.8: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/puntbrush-v1.0.8)
 - Video Utilitiberius 2.0.4: [release page](https://github.com/lightiberius/tiberius-claudius/releases/tag/vu-v2.0.4)
 
 ## ON WINDOWS (POWERSHELL)
@@ -61,12 +61,12 @@ The easiest way is to check the APK on a computer (above) before copying it to t
 
 ## THE FINGERPRINTS FOR THESE VERSIONS
 
-**PuntBrush 1.0.7**
+**PuntBrush 1.0.8**
 
 ```
-4e2c2e3f41ca7e6073d6c62f9ba34bb39671596014141115b8cf760ed6a0e4dd  PuntBrush-Setup.exe
-ac3b99a2467247cc89591d37c9e1c60b31739cd1f6593794c1937a39392c9c30  PuntBrush-linux-x86_64.tar.gz
-b3162a97e99835960fedfb5555686961365f988f03dedea890421744183038f9  PuntBrush.apk
+0a878ce8e440e3542d3962c2bd1d263e3b4066c8fe37282cb3d6ea448fb515fe  PuntBrush-Setup.exe
+7d3819fe0e23e7180cec610ebff9cad3d0ddfc05bcfce5f6acf318badbea7413  PuntBrush-linux-x86_64.tar.gz
+403c8b68109ce3f4dd0f4aabedd14b845bb51fe3e2a4ae0c3d92fe473273b589  PuntBrush.apk
 ```
 
 **Video Utilitiberius 2.0.4**
@@ -76,4 +76,4 @@ b3162a97e99835960fedfb5555686961365f988f03dedea890421744183038f9  PuntBrush.apk
 ```
 
 > [!NOTE]
-> The example above is PuntBrush 1.0.0's Windows installer (1.0.7's fingerprints are listed above). Every version has its own fingerprints: always compare with the release page for the version you downloaded.
+> The example above is PuntBrush 1.0.0's Windows installer (1.0.8's fingerprints are listed above). Every version has its own fingerprints: always compare with the release page for the version you downloaded.

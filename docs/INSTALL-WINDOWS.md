@@ -7,7 +7,7 @@ For **PuntBrush** and **Video Utilitiberius (VU)**. Windows 10 or 11, 64-bit. Ab
 ## THE SHORT VERSION
 
 <table>
-<tr><td width="56"><img src="../assets/step-1.png" alt="1" width="48"></td><td><b>DOWNLOAD</b> the installer: <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/puntbrush-v1.0.7/PuntBrush-Setup.exe"><code>PuntBrush-Setup.exe</code></a> or <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/vu-v2.0.4/VideoUtilitiberius-Setup.exe"><code>VideoUtilitiberius-Setup.exe</code></a>.</td></tr>
+<tr><td width="56"><img src="../assets/step-1.png" alt="1" width="48"></td><td><b>DOWNLOAD</b> the installer: <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/puntbrush-v1.0.8/PuntBrush-Setup.exe"><code>PuntBrush-Setup.exe</code></a> or <a href="https://github.com/lightiberius/tiberius-claudius/releases/download/vu-v2.0.4/VideoUtilitiberius-Setup.exe"><code>VideoUtilitiberius-Setup.exe</code></a>.</td></tr>
 <tr><td><img src="../assets/step-2.png" alt="2" width="48"></td><td><b>DOUBLE-CLICK IT</b> in your Downloads folder.</td></tr>
 <tr><td><img src="../assets/step-3.png" alt="3" width="48"></td><td>If Windows says <b>"Windows protected your PC"</b>: <b>More info → Run anyway</b> (pictures below).</td></tr>
 <tr><td><img src="../assets/step-4.png" alt="4" width="48"></td><td><b>CHOOSE</b> "Install for me only" (no admin needed) or "for all users". Click <b>Next</b> until <b>Finish</b>.</td></tr>

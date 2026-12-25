@@ -6,6 +6,11 @@ Newest at the top. Short and friendly: the full detail is in each app's built-in
 
 ---
 
+## <img src="assets/icon-puntbrush.png" alt="" width="28"> PUNTBRUSH 1.0.8 · 2026-12
+
+- **The last pictures in the new colours:** the Friends icon that shows when Video Utilitiberius is on the network, and a spare Android icon.
+- Nothing else changes. Install right over 1.0.7 (Android: from 1.0.5 or older, uninstall first; see 1.0.6).
+
 ## <img src="assets/icon-vu.png" alt="" width="28"> VIDEO UTILITIBERIUS 2.0.4 · 2026-12
 
 - **Fixed:** saving the settings no longer shows HOTKEYS FAIL for the three LOCK keys.
