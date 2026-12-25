@@ -1,5 +1,5 @@
 <!-- Paste below this line into the GitHub Release for tag puntbrush-v1.0.0, title: PuntBrush 1.0.0 -->
-<p align="center"><img src="https://github.com/lightiberius/claudius-tiberius/raw/main/assets/hero-puntbrush.png" alt="PuntBrush" width="100%"></p>
+<p align="center"><img src="https://github.com/lightiberius/tiberius-claudius/raw/main/assets/hero-puntbrush.png" alt="PuntBrush" width="100%"></p>
 
 ## PUNTBRUSH 1.0.0: FIRST PUBLIC RELEASE 🌈
 
@@ -9,9 +9,9 @@ A touchscreen light-drawing instrument for live shows. Draw with your fingers, p
 
 | Your machine | Download | Size | How to install |
 |---|---|---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | **`PuntBrush-Setup.exe`** | ~32 MB | [Windows guide](https://github.com/lightiberius/claudius-tiberius/blob/main/docs/INSTALL-WINDOWS.md) |
-| 🎮 **Steam Deck / Linux** (x86-64) | **`PuntBrush-linux-x86_64.tar.gz`** | ~40 MB | [Steam Deck & Linux guide](https://github.com/lightiberius/claudius-tiberius/blob/main/docs/INSTALL-STEAM-DECK-LINUX.md) |
-| 📱 **Android tablet** | **`PuntBrush.apk`** | ~35 MB | [Android guide](https://github.com/lightiberius/claudius-tiberius/blob/main/docs/INSTALL-ANDROID.md) |
+| 🪟 **Windows 10 / 11** (64-bit) | **`PuntBrush-Setup.exe`** | ~32 MB | [Windows guide](https://github.com/lightiberius/tiberius-claudius/blob/main/docs/INSTALL-WINDOWS.md) |
+| 🎮 **Steam Deck / Linux** (x86-64) | **`PuntBrush-linux-x86_64.tar.gz`** | ~40 MB | [Steam Deck & Linux guide](https://github.com/lightiberius/tiberius-claudius/blob/main/docs/INSTALL-STEAM-DECK-LINUX.md) |
+| 📱 **Android tablet** | **`PuntBrush.apk`** | ~35 MB | [Android guide](https://github.com/lightiberius/tiberius-claudius/blob/main/docs/INSTALL-ANDROID.md) |
 
 Files are under **Assets** at the bottom of this page. You don't need a GitHub account. Ignore the "Source code" files: they're GitHub's, not the app.
 
@@ -26,11 +26,11 @@ Files are under **Assets** at the bottom of this page. You don't need a GitHub a
 - **MIDI** with LEARN and PROFILES (Windows), **OSC** everywhere.
 - **Shows** that autosave with backups. **HELP** built in: SETTINGS → HELP.
 
-Full list: [CHANGELOG](https://github.com/lightiberius/claudius-tiberius/blob/main/CHANGELOG.md).
+Full list: [CHANGELOG](https://github.com/lightiberius/tiberius-claudius/blob/main/CHANGELOG.md).
 
 ### ✅ CHECK YOUR DOWNLOAD (OPTIONAL)
 
-`SHA256SUMS.txt` is attached. [How to check, in plain steps](https://github.com/lightiberius/claudius-tiberius/blob/main/docs/VERIFY-DOWNLOADS.md).
+`SHA256SUMS.txt` is attached. [How to check, in plain steps](https://github.com/lightiberius/tiberius-claudius/blob/main/docs/VERIFY-DOWNLOADS.md).
 
 ```
 55465f7d6f815c6bb3950d5cdcc0e47e41c9d504082e1deacfe90a861a7394c3  PuntBrush-Setup.exe
@@ -40,12 +40,12 @@ a206207a93cbeea39daf7c73063f648c8d4038dbf7bd7facde0b40181c1adf76  PuntBrush.apk
 
 ### 🛟 PROBLEMS?
 
-In the app: **SETTINGS → TESTING → REPORT**. Or see the [FAQ](https://github.com/lightiberius/claudius-tiberius/blob/main/docs/FAQ.md).
+In the app: **SETTINGS → TESTING → REPORT**. Or see the [FAQ](https://github.com/lightiberius/tiberius-claudius/blob/main/docs/FAQ.md).
 
 ---
 
 **Not for safety-critical or life-safety use** (rigging, automation, pyrotechnics, special effects, emergency lighting, evacuation or public-address systems). Check your rig yourself before a show.
 
-Free under the MIT License. **Made by Claudius Tiberius — designed and directed by Tiberius and coded by Claude.**
+Free under the MIT License. **Made by Tiberius Claudius — designed and directed by Tiberius and coded by Claude.**
 
 <sub>NDI® is a registered trademark of Vizrt NDI AB · ndi.video</sub>
