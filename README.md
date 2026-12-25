@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-claudius-tiberius.png" alt="PuntBrush and Video Utilitiberius: free apps for lighting and video crews, by Tiberius Claudius" width="100%">
+  <img src="assets/hero-tiberius-claudius.png" alt="PuntBrush and Video Utilitiberius: free apps for lighting and video crews, by Tiberius Claudius" width="100%">
 </p>
 
 <h3 align="center">TWO FREE APPS FOR THE PEOPLE WHO RUN THE SHOW.<br>DRAW LIGHT WITH YOUR FINGERS. KEEP YOUR VIDEO RIG HONEST.</h3>
